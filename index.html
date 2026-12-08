@@ -1,0 +1,468 @@
+ <!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Bestone Beton | Rasmiy sayt</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #101010;
+    color: white;
+}
+
+header {
+    background: #202020;
+    padding: 20px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    border-bottom: 2px solid #ffb000;
+}
+
+.logo {
+    color: #ffb000;
+    font-size: 27px;
+    font-weight: bold;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 15px;
+}
+
+nav a:hover {
+    color: #ffb000;
+}
+
+.hero {
+    min-height: 570px;
+    background:
+    linear-gradient(90deg,rgba(0,0,0,.82),rgba(0,0,0,.2)),
+    url('photo_2026-12-02_21-37-11.jpg')
+    center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    padding: 8%;
+}
+
+.hero-content {
+    max-width: 650px;
+}
+
+.hero h1 {
+    font-size: 58px;
+    color: #ffb000;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 22px;
+    line-height: 1.6;
+    margin-bottom: 30px;
+}
+
+.btn {
+    display: inline-block;
+    background: #ffb000;
+    color: #111;
+    padding: 15px 30px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: .3s;
+}
+
+.btn:hover {
+    background: white;
+    transform: scale(1.04);
+}
+
+section {
+    padding: 70px 7%;
+}
+
+h2 {
+    text-align: center;
+    font-size: 35px;
+    color: #ffb000;
+    margin-bottom: 40px;
+}
+
+.products,
+.projects,
+.advantages {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(230px,1fr));
+    gap: 25px;
+}
+
+.card {
+    background: #303030;
+    padding: 35px 20px;
+    border-radius: 12px;
+    border: 1px solid #555;
+    text-align: center;
+    transition: .3s;
+}
+
+.card:hover,
+.project-card:hover {
+    transform: translateY(-7px);
+}
+
+.card h3 {
+    color: #ffb000;
+    font-size: 28px;
+    margin-bottom: 15px;
+}
+
+.card p {
+    color: #eee;
+    line-height: 1.6;
+}
+
+/* LOYIHALARIMIZ */
+
+.project-card {
+    background: #303030;
+    border-radius: 12px;
+    overflow: hidden;
+    border: 1px solid #555;
+    transition: .3s;
+}
+
+.project-card img {
+    width: 100%;
+    height: 240px;
+    object-fit: cover;
+    display: block;
+}
+
+.project-card h3 {
+    color: #ffb000;
+    padding: 15px 15px 5px;
+}
+
+.project-card p {
+    color: white;
+    padding: 10px 15px 20px;
+    line-height: 1.5;
+}
+
+.advantage {
+    background: #303030;
+    padding: 30px;
+    text-align: center;
+    border-radius: 10px;
+    border: 1px solid #444;
+}
+
+.advantage h3 {
+    color: #ffb000;
+    margin-bottom: 12px;
+}
+
+.about {
+    background: #252525;
+    text-align: center;
+}
+
+.about p {
+    max-width: 800px;
+    margin: auto;
+    font-size: 19px;
+    line-height: 1.8;
+    color: #eee;
+}
+
+.contact {
+    background: #252525;
+    text-align: center;
+}
+
+.contact p {
+    font-size: 20px;
+    margin: 20px;
+}
+
+.phone {
+    color: #ffb000;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.contact .btn {
+    margin-top: 20px;
+}
+
+footer {
+    background: #151515;
+    padding: 25px;
+    text-align: center;
+    color: #ccc;
+    border-top: 2px solid #ffb000;
+    line-height: 1.8;
+}
+
+@media(max-width:700px) {
+    header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    nav {
+        justify-content: center;
+    }
+
+    .hero {
+        min-height: 450px;
+    }
+
+    .hero h1 {
+        font-size: 38px;
+    }
+
+    .hero p {
+        font-size: 18px;
+    }
+
+    h2 {
+        font-size: 28px;
+    }
+
+    section {
+        padding: 50px 5%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+ <header>
+    <div class="logo">BOSTONE BETON</div>
+ <nav>
+        <a href="#home">Bosh sahifa</a>
+        <a href="#products">Mahsulotlar</a>
+        <a href="#projects">Loyihalarimiz</a>
+        <a href="#advantages">Afzalliklar</a>
+        <a href="#about">Biz haqimizda</a>
+        <a href="#contact">Aloqa</a>
+    </nav>
+</header>
+
+<!-- BOSH SAHIFA -->
+
+<div class="hero" id="home">
+    <div class="hero-content">
+        <h1>Bestone Beton</h1>
+        <p>
+            Sifatli beton. Mustahkam kelajak!
+            Qurilish uchun ishonchli beton mahsulotlari.
+        </p>
+
+        <a href="#contact" class="btn">
+            BUYURTMA BERISH
+        </a>
+    </div>
+</div>
+
+<!-- MAHSULOTLAR -->
+
+<section id="products">
+
+    <!-- MAHSULOTLAR -->
+
+<section id="products">
+
+    <h2>MAHSULOTLARIMIZ</h2>
+
+    <div class="products">
+
+        <div class="card">
+            <h3>M100</h3>
+            <p>Tayyorgarlik qatlami va to'shama uchun</p>
+        </div>
+
+        <div class="card">
+            <h3>M150</h3>
+            <p>Poydevor osti, yo'lak va maydonchalar uchun</p>
+        </div>
+
+        <div class="card">
+            <h3>M200</h3>
+            <p>Yengil poydevor va tekislash ishlari uchun</p>
+        </div>
+
+        <div class="card">
+            <h3>M250</h3>
+            <p>Poydevor, plita va devor qurilishi uchun</p>
+        </div>
+
+        <div class="card">
+            <h3>M300</h3>
+            <p>Monolit poydevor va ustunlar uchun</p>
+        </div>
+
+        <div class="card">
+            <h3>M350</h3>
+            <p>Mustahkam konstruksiyalar uchun</p>
+        </div>
+
+        <div class="card">
+            <h3>M400</h3>
+            <p>Yuqori yuklamali konstruksiyalar uchun</p>
+        </div>
+
+        <div class="card">
+            <h3>M450</h3>
+            <p>Maxsus va o'ta mustahkam konstruksiyalar uchun</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- LOYIHALARIMIZ -->
+
+<section id="projects">
+
+    <h2>LOYIHALARIMIZ</h2>
+
+    <div class="projects">
+
+        <div class="project-card">
+            <img
+            src="photo_2026-12-02_01-32-02.jpg"
+            alt="Beton quyish jarayoni">
+
+            <h3>Beton quyish jarayoni</h3>
+            <p>
+                Qurilish maydonida beton quyish ishlari.
+            </p>
+        </div>
+
+        <div class="project-card">
+            <img
+            src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=900"
+            alt="Beton qurilish ishlari">
+
+            <h3>Beton qurilish ishlari</h3>
+            <p>
+                Maxsus texnikalar yordamida beton ishlari.
+            </p>
+        </div>
+
+        <div class="project-card">
+            <img
+            src="https://images.unsplash.com/photo-1517089596392-fb9a9033e05b?w=1600"
+            alt="Qurilish maydonida beton">
+
+            <h3>Yirik qurilish loyihalari</h3>
+            <p>
+                Katta obyektlarda beton quyish va qurilish ishlari.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<!-- AFZALLIKLAR -->
+
+<section id="advantages">
+
+    <h2>BIZNING AFZALLIKLARIMIZ</h2>
+
+    <div class="advantages">
+
+        <div class="advantage">
+            <h3>SIFAT</h3>
+            <p>Sifatli beton mahsulotlari.</p>
+        </div>
+
+        <div class="advantage">
+            <h3>ISHONCH</h3>
+            <p>Mijozlarga ishonchli xizmat.</p>
+        </div>
+
+        <div class="advantage">
+            <h3>YETKAZIB BERISH</h3>
+            <p>Betonni manzilga yetkazish xizmati.</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- BIZ HAQIMIZDA -->
+
+<section class="about" id="about">
+
+    <h2>BIZ HAQIMIZDA</h2>
+
+    <p>
+        BOSTONE BETON — beton ishlab chiqarish va yetkazib
+        berish yo'nalishida faoliyat yurituvchi korxona.
+        Biz mijozlarimizga sifatli mahsulot, ishonchli xizmat
+        va qulay hamkorlik taklif qilamiz.
+        Biz bilan qurilishingiz yanada mustahkam!
+    </p>
+
+</section>
+
+<!-- ALOQA -->
+
+<section class="contact" id="contact">
+
+    <h2>BIZ BILAN BOG'LANING</h2>
+[03.12.2026 22:14] .: <p>
+       
+        <a class="phone" href="tel:+998994440330">
+            +998 99 444 03 30
+        </a>
+    </p>
+
+    <p>
+       
+        <a class="phone" href="tel:+998909940503">
+            +998 90 994 05 03
+        </a>
+    </p>
+
+    <a class="btn" href="tel:+998994440330">
+        QO'NG'IROQ QILISH
+    </a>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+    <p>© 2026 BOSTONE BETON</p>
+    <p>Sifatli beton. Mustahkam kelajak!</p>
+    <p>Barcha huquqlar himoyalangan.</p>
+</footer>
+
+</body>
+</html>
